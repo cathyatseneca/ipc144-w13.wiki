@@ -3,3 +3,5 @@ As this is the introduction to C class, many of you may be starting your first s
 ## Minimum setup:
 
 You need to get your seneca id and matrix account.  Your programs must work on matrix to be considered working.  It is the environment that I will use when I do examples in class.  matrix can be accessed from any computer in our labs using various terminal programs.
+
+## Using your own computer
