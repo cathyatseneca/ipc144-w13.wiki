@@ -7,11 +7,11 @@ You need to get your seneca id and matrix account.  Your programs must work on m
 
 ==Using your own computer==
 
-===Linux===
+=== Windows===
 
-====Connecting to matrix====
+==== Connecting to matrix====
 
-====Local compiler/editor====
+==== Local compiler/editor====
 
 === Mac===
 
@@ -19,8 +19,8 @@ You need to get your seneca id and matrix account.  Your programs must work on m
 
 ==== Local compiler/editor====
 
-=== Windows===
+===Linux===
 
-==== Connecting to matrix====
+====Connecting to matrix====
 
-==== Local compiler/editor====
+====Local compiler/editor====
