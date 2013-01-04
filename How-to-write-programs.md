@@ -1,1 +1,0 @@
-A program gives a series of instructions to the computer to do something useful.
