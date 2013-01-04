@@ -10,17 +10,43 @@ You need to get your seneca id and matrix account.  Your programs must work on m
 === Windows===
 
 ==== Connecting to matrix====
+To connect to matrix, you need some sort of ssh terminal program.  One such is Putty [[http://www.chiark.greenend.org.uk/~sgtatham/putty/]]
+
+There are others out there.  You will likely learn about it in your ULI class
 
 ==== Local compiler/editor====
+
+For windows, it is recommended that you use Visual Studio:
+
+https://inside.senecac.on.ca/clientservices
+
+Click on software --> software downloads
+
+It will ask you to log in with your seneca id, after doing so, choose MSDN from the menu at the top, scroll down until you get to visual studio 2012.  Make sure you install command line tools.
+
+For editor, you can use visual studio's editor but it may be more complex than you need.  We will not be using Visual studio for the most part, only its command line tools so you may find it easier to use a simpler editor.   Any editor to do, just be careful about carriage returns when you upload code to matrix for final testing.  Some that I have used and like for windows include:
+* sublime text (http://www.sublimetext.com/)
+* editplus (http://www.editplus.com/)
 
 === Mac===
 
 ==== Connecting to matrix====
+Just the terminal program (applications --> utilities --> Terminal) that comes with Macs will do.  I can't remember if it was part of the standard install or not but it is available on the supplementary disc (or whatever form that comes in now)
 
 ==== Local compiler/editor====
+Xcode, make sure you install the command line tools
+
+For editors, you have 2 choices... if you are use to working in the linux environment with editors like vi, you can just open up a terminal and code the same way as you would on matrix.  All the standard editors like vi should be available to you.  If you prefer something with a nicer gui, there are a number of editors available:
+
+* sublime text (http://www.sublimetext.com)
+
+There are others, you can choose what you want
 
 ===Linux===
 
 ====Connecting to matrix====
+There should be some sort of terminal program already installed
 
 ====Local compiler/editor====
+You should have a number of editors and compilers just from your standard linux install (at least the command line ones)
+
