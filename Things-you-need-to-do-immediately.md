@@ -8,6 +8,18 @@ You need to get your seneca id and matrix account.  Your programs must work on m
 
 ### Linux
 
+#### Connecting to matrix
+
+#### Local compiler/editor
+
 ### Mac
 
+#### Connecting to matrix
+
+#### Local compiler/editor
+
 ### Windows
+
+#### Connecting to matrix
+
+#### Local compiler/editor
