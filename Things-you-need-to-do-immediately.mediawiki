@@ -1,5 +1,5 @@
 ==Introduction==
-As this is the introduction to C class, many of you may be starting your first semester at Seneca.  It is extremely important not to get behind in your classes.   You will find that the class moves fairly quickly and it is all too easy to fall behind especially as you get work in multiple classes.  Take these first few days to make sure you have a properly set up computing environment.  This section only covers software and how to get account.  For a more thorough discussion/explanation of your computing environment please see the section on [[How to write a program]]
+As this is the introduction to C class, many of you may be starting your first semester at Seneca.  It is extremely important not to get behind in your classes.   You will find that the class moves fairly quickly and it is all too easy to fall behind especially as you get work in multiple classes.  Take these first few days to make sure you have a properly set up computing environment.  This section only covers software and how to get account.  For a more thorough discussion/explanation of your computing environment please see the section on [[Understanding your Computing Environment]]
 
 ==Minimum setup==
 
