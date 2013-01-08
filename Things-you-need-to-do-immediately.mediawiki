@@ -34,9 +34,9 @@ For editor, you can use visual studio's editor but it may be more complex than y
 Just the terminal program (applications --> utilities --> Terminal) that comes with Macs will do.  I can't remember if it was part of the standard install or not but it is available on the supplementary disc (or whatever form that comes in now)
 
 ==== Local compiler/editor====
-Xcode, make sure you install the command line tools
+use Xcode (on my older macs it came on the second disc, you just need to install it.  On newer macs you may need to download from app store), make sure you install the command line tools
 
-For editors, you have 2 choices... if you are use to working in the linux environment with editors like vi, you can just open up a terminal and code the same way as you would on matrix.  All the standard editors like vi should be available to you.  If you prefer something with a nicer gui, there are a number of editors available:
+For editors, you have 2 choices... if you are use to working in the shell environment with editors like vi, you can just open up a terminal and code the same way as you would on matrix.  All the standard editors like vi should be available to you.  If you prefer something with a nicer gui, there are a number of editors available:
 
 * sublime text (http://www.sublimetext.com)
 
