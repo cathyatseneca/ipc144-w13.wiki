@@ -20,3 +20,16 @@ http://scs.senecac.on.ca/~catherine.leung/subject/ipc144
 * Tests (2): 40%
 * Final: 30%
 
+## In class code examples
+
+To access the code from class, you can either:
+
+copy them to your own directory on matrix:
+
+cp /home/catherine.leung/ipc144-w13/somefile.c  ~/myipcfolder
+
+(replace somefile.c with the file you want, replace myipcfolder with the name of the folder you put your ipc course material in)
+
+Or you can view and download them from github:
+
+https://github.com/cathyatseneca/ipc144-w13
