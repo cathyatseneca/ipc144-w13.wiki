@@ -10,9 +10,11 @@ You need to get your seneca id and matrix account.  Your programs must work on m
 === Windows===
 
 ==== Connecting to matrix====
-To connect to matrix, you need some sort of ssh terminal program.  One such is Putty [[http://www.chiark.greenend.org.uk/~sgtatham/putty/]]
+To connect to matrix, you need some sort of ssh terminal program.  One such is Putty [http://www.chiark.greenend.org.uk/~sgtatham/putty/]
 
-There are others out there.  You will likely learn about it in your ULI class
+There are others out there.  You will likely learn about it in your ULI class.  Your account for matrix should be automatically created, but if you don't have it yet, you can get it from:
+
+[https://inside.senecac.on.ca/clientservices/account_management/]
 
 ==== Local compiler/editor====
 
