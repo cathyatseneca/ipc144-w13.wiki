@@ -5,6 +5,10 @@ As this is the introduction to C class, many of you may be starting your first s
 
 You need to get your seneca id and matrix account.  Your programs must work on matrix to be considered working.  It is the environment that I will use when I do examples in class.  matrix can be accessed from any computer in our labs using various terminal programs.
 
+Your account for matrix should be automatically created, but if you don't have it yet, you can get it from:
+
+[https://inside.senecac.on.ca/clientservices/account_management/]
+
 ==Using your own computer==
 
 === Windows===
@@ -12,9 +16,7 @@ You need to get your seneca id and matrix account.  Your programs must work on m
 ==== Connecting to matrix====
 To connect to matrix, you need some sort of ssh terminal program.  One such is Putty [http://www.chiark.greenend.org.uk/~sgtatham/putty/]
 
-There are others out there.  You will likely learn about it in your ULI class.  Your account for matrix should be automatically created, but if you don't have it yet, you can get it from:
-
-[https://inside.senecac.on.ca/clientservices/account_management/]
+There are others out there.  You will likely learn about it in your ULI class.  
 
 ==== Local compiler/editor====
 
