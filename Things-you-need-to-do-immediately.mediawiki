@@ -3,7 +3,7 @@ As this is the introduction to C class, many of you may be starting your first s
 
 ==Minimum setup==
 
-You need to get your seneca id and matrix account.  Your programs must work on matrix to be considered working.  It is the environment that I will use when I do examples in class.  matrix can be accessed from any computer in our labs using various terminal programs.
+You need to get your seneca id and matrix account.  Your programs must work on matrix to be considered working.  It is the environment that I will use when I do examples in class.  matrix can be accessed from any computer in our labs using various terminal programs.  Details on how to connect are listed below for various platforms.  Follow the instructions for your machine
 
 Your account for matrix should be automatically created, but if you don't have it yet, you can get it from:
 
@@ -18,6 +18,10 @@ To connect to matrix, you need some sort of ssh terminal program.  One such is P
 
 There are others out there.  You will likely learn about it in your ULI class.  
 
+For more information about connecting to matrix with putty see:
+
+[https://scs.senecac.on.ca/~chris.szalwinski/resources/putty.html]
+
 ==== Local compiler/editor====
 
 For windows, it is recommended that you use Visual Studio:
@@ -28,7 +32,7 @@ Click on software --> software downloads
 
 It will ask you to log in with your seneca id, after doing so, choose MSDN from the menu at the top, scroll down until you get to visual studio 2012.  Make sure you install command line tools.
 
-For editor, you can use visual studio's editor but it may be more complex than you need.  We will not be using Visual studio for the most part, only its command line tools so you may find it easier to use a simpler editor.   Any editor to do, just be careful about carriage returns when you upload code to matrix for final testing.  Some that I have used and like for windows include:
+For editor, you can use visual studio's editor but it may be more complex than you need.  We will not be using Visual studio for the most part, only its command line tools so you may find it easier to use a simpler editor.   Any editor will do, just be careful about carriage returns when you upload code to matrix for final testing.  Some that I have used and like for windows include:
 * sublime text [http://www.sublimetext.com/]
 * editplus [http://www.editplus.com/]
 
@@ -36,6 +40,12 @@ For editor, you can use visual studio's editor but it may be more complex than y
 
 ==== Connecting to matrix====
 Just the terminal program (applications --> utilities --> Terminal) that comes with Macs will do.  I can't remember if it was part of the standard install or not but it is available on the supplementary disc (or whatever form that comes in now)
+
+To connect to matrix, execute this command from your terminal:
+
+ssh <i>yourlearnid</i>@matrix.senecac.on.ca
+
+type in password at prompt
 
 ==== Local compiler/editor====
 use Xcode (on my older macs it came on the second disc, you just need to install it.  On newer macs you may need to download from app store), make sure you install the command line tools
@@ -49,7 +59,15 @@ There are others, you can choose what you want
 ===Linux===
 
 ====Connecting to matrix====
-There should be some sort of terminal program already installed
+There should be some sort of terminal program already installed.  It may be called console or something along those lines.
+
+In any case bring up a command prompt and execute the following line:
+
+To connect to matrix, execute this command from your terminal:
+
+ssh <i>yourlearnid</i>@matrix.senecac.on.ca
+
+type in password at prompt
 
 ====Local compiler/editor====
 You should have a number of editors and compilers just from your standard linux install (at least the command line ones)
