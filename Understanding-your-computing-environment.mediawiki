@@ -1,0 +1,13 @@
+==Matrix==
+In this class, we will be working on a computer named matrix.  You can connect to matrix using a terminal program of some sort (there are many out there to choose from, see the document for setting up your computing environment for links to these programs.  Matrix runs the linux operating system, and many of you will be able to work on it at the same time.  all the processing that you do occurs on matrix and not your local computer.  You will instruct matrix to compile a program for you or run a program for you and you will be able to see the output or enter in the data but the bulk of the work happens on matrix.
+
+You may also choose to work on your own computers.  The advantage of doing this is that you do not need an internet connection to do your work.  However, do note that at the end of the day, we expect that your program runs flawlessly on matrix.  Sometimes you will find that small errors may not be caught on your local machine and you it shows up when you run it on matrix.  You should always test your programs on matrix before you submit it.
+
+==Editors and Compilers==
+
+The programming language we will use this term is C.  It is an old language but still used.  It is very very fast as the code is as close to the machine as you can get while still being considered "high level".  The most basic pieces of software that you need when programming in C, is an editor and a compiler.
+
+An Editor is a program that lets you create text. For example, notepad which comes on any windows machine is a text editor (not a very good one).  On matrix, you can choose vi (which you will learn about in ULI class), pico or nled.  The editor that you choose to use does not matter for the most part.  However, if you are on a windows machine, a bad text editor could mess up your newlines so you may wish to look into it a bit.
+
+A Compiler is a translation program.  Its job is to take the code that you wrote (written in C) and translate it into machine code that the computer understands.  On matrix, this program is called gcc.  On windows, you can get visual studio (available for free from the school, see other notes on where to get it) and use its command line compiler.  On macs you can get xcode and that will install gcc
+
