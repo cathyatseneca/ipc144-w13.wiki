@@ -4,4 +4,3 @@ This repository contains material for IPC144 (section E in particular) Winter 20
 * [[Things You Need to do Immediately]]
 * [[Understanding your Computing Environment]]
 * [[videos]]
-* [[How do computers store data]]
