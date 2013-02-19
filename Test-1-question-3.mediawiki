@@ -22,3 +22,7 @@ int main(void){
     }
 }
 </pre>
+
+*[[Test 1 Question 1]]
+*[[Test 1 Question 2]]
+*[[Test 1 Question 3]]
