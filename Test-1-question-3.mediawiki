@@ -1,0 +1,24 @@
+Question 3 Walkthrough.  What is the exact output of the following program? (20 marks)
+
+<pre>
+#include <stdio.h>
+
+int main(void){
+    int num= 57691;
+
+    int final=0;
+
+    int n;
+
+    printf("num: %d\n",num);
+
+    while(num!=0){
+        n=num%10;
+        final=(final*10)+n;
+        num=num/10;
+        printf("n: %d\n",n);
+        printf("num: %d\n",num);
+        printf("final: %d\n",final);
+    }
+}
+</pre>
