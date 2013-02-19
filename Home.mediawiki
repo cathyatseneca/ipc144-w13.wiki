@@ -7,4 +7,4 @@ This repository contains material for IPC144 (section E in particular) Winter 20
 
 
 ==Practice questions==
-*[Practice Test 1]
+* [[Practice Test 1]]
