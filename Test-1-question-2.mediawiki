@@ -1,0 +1,34 @@
+Write a program that will prompt the user for positive whole numbers and print out the largest number they entered.
+
+The program will begin with a brief introductory message saying what it will do.  It will then ask the user to enter numbers and will keep doing this until they enter a value that is 0 or negative.  It will then print out the largest value the user had entered (not including the 0 or negative value).  If the user had entered no values, the program will display an error message saying that no numbers were entered.
+
+
+Sample Runs( Your program must work to specification set above, this sample run is used only to clarify the way the program might look or feel)
+Sample run # 1
+<pre>
+
+This program will tell the biggest number you entered
+
+Enter a number (use 0 or negative value to terminate program): 5
+Enter a number (use 0 or negative value to terminate program): 15
+Enter a number (use 0 or negative value to terminate program): 42
+Enter a number (use 0 or negative value to terminate program): 3
+Enter a number (use 0 or negative value to terminate program): 10
+Enter a number (use 0 or negative value to terminate program): 0
+
+The biggest number you entered was 42
+</pre>
+
+
+Sample run #2
+
+<pre>
+
+This program will tell the biggest number you entered
+
+Enter a number (use 0 or negative value to terminate program): -1
+
+You did not enter any positive values
+
+</pre>
+
