@@ -11,8 +11,9 @@ Your program needs to do a basic check to ensure that the values entered by the 
 
 Sample Runs( Your program must work to specification set above, this sample run is used only to clarify the way the program might look or feel)
 
-Sample run # 1
+===Sample run # 1===
 
+<pre>
 This program will calculate metric lengths given measurements in
 imperial units of feet and inches
 
@@ -20,9 +21,9 @@ Enter the feet portion of the measurement: 4
 Enter the inch portion of the measurement: 11.5
 
 4 feet 11.50 inch = 151.13 cm
- 
-Sample run # 2
-
+</pre> 
+===Sample run # 2===
+<pre>
 This program will calculate metric lengths given measurements in
 imperial units of feet and inches
 
@@ -30,3 +31,4 @@ Enter the feet portion of the measurement: -4
 Enter the inch portion of the measurement: 11.5
 
 One or more of the values entered was negative
+</pre>
