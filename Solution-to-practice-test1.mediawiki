@@ -6,4 +6,20 @@
 </pre>
 ==Q3==
 <pre>
+num: 57691
+n: 1
+num: 5769
+final: 1
+n: 9
+num: 576
+final: 19
+n: 6
+num: 57
+final: 196
+n: 7
+num: 5
+final: 1967
+n: 5
+num: 0
+final: 19675
 </pre>
