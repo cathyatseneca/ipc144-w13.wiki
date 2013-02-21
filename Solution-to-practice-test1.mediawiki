@@ -3,6 +3,36 @@
 </pre>
 ==Q2==
 <pre>
+#include <stdio.h>
+int main(void){
+  int biggest = 0;       //stores biggest number encountered so far
+                         //initialize to 0 because we know that 0 or negatives is used
+                         //to terminate program, thus a value of 0 will indicate no data
+                         //was entered.  Furthermore, any number entered will always be bigger
+                         //than 0
+
+  int inputValue;        //stores inputValue entered by user
+
+  printf("This program will tell you the biggest number you entered\n");
+  
+  //prime the loop... ask for a value before you do your first check
+  printf("Enter a number (use 0 or negative value to terminate the program): ");
+  scanf("%d",&inputValue);
+  while(inputValue > 0){
+    if(inputValue > biggest){
+       biggest=inputValue;
+    }
+    printf("Enter a number (use 0 or negative value to terminate the program): ");
+    scanf("%d",&inputValue);
+  }
+
+  if(biggest == 0){
+    printf("You did not enter any positive values\n");
+  }
+  else{
+    printf("The biggest number you entered was: %d\n", biggest);
+  }
+}
 </pre>
 ==Q3==
 <pre>
