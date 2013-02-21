@@ -34,16 +34,25 @@ int main(void){
   printf("This program will tell you the biggest number you entered\n");
   
   //prime the loop... ask for a value before you do your first check
+  //in the while condition
   printf("Enter a number (use 0 or negative value to terminate the program): ");
   scanf("%d",&inputValue);
+
+  //this loop runs as long as inputValue is positive
   while(inputValue > 0){
+    //if what the user had entered is bigger than the current biggest value
+    //change biggest to that value
     if(inputValue > biggest){
        biggest=inputValue;
     }
+
+    //ask for another value
     printf("Enter a number (use 0 or negative value to terminate the program): ");
     scanf("%d",&inputValue);
   }
 
+  //if biggest is 0, it means no data was entered.  If even one positive value
+  //was entered, it would have gone into the loop and the if statement
   if(biggest == 0){
     printf("You did not enter any positive values\n");
   }
