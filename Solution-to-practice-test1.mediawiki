@@ -1,5 +1,23 @@
 ==Q1==
 <pre>
+#include <stdio.h>
+int main(void){
+  int feet;
+  double inches;
+  printf("This program will calculate metric lengths given measurements in\n");
+  printf("imperial units of feet and inches\n\n");
+  printf("Enter the feet portion of the measurement\n");
+  scanf("%d",&feet);
+  printf("Enter the inch portion of the measurement\n");
+  scanf("%lf",&inches);
+  
+  if(feet < 0 || inches < 0){
+    printf("One or more of the values entered was negative\n");
+  }
+  else{
+    printf("%d feet %.2lf inches = %.2lf cm\n",feet, inches, (feet*12+inches)*2.54);
+  }
+}
 </pre>
 ==Q2==
 <pre>
