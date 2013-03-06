@@ -1,0 +1,8 @@
+==Q1==
+* A - must initialize variables before adding to them.  Initialization must be to 0.
+* B - use while loops not for loops for things where you don't know how many you will have
+* C - logical error
+* D - A variable can only store one thing.  If you use it for input you can't use it to also track how many meet the criteria
+* E - code is not done in proper logical error. will lead to errors
+* F - breaks spec as we do not know how many values someone will enter.  They can enter as many as they want.
+* G - if statements occur only once, choose one of two paths.  If you want to do something over and over as long as some condition is still true, you need a loop.
