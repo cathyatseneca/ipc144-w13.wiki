@@ -1,10 +1,10 @@
-<b>Programming</b>
+==Programming==
 
 This question is in two parts read each part carefully.  Even if you do not know how to do one part properly you could still get full marks on the other parts.
 
 All question relates to the problem of storing passenger information of trains.  Each train is represented by an integer array.  Each element of the array represents the number of passengers in a car of the train.  You will write the following functions:
 
-<b>Part A (10 marks):</b>
+===Part A (10 marks):===
 
 <b>void getStats(int train[],int numcars ,int* most,int* least);</b>
 
@@ -28,20 +28,18 @@ Example (remember, this is just an example to help you understand the problem, d
 |4
 |}
 
-
-
-		car # 1 (data stored in array[0]) has 2 people in it.
+car # 1 (data stored in array[0]) has 2 people in it.
 
 Car number #3 (array at index 2) has the most people at 6.  Car number 5 (array at index 4) has the least people in it at 1. Thus, function will pass back 3 for through the pointer most and 5 through the pointer least.  
  
-Part B(10 marks):
+===Part B(10 marks):===
 
-int Load(int train[], int capacity, int numcars, int numpeople);
+<b>int load(int train[], int capacity, int numcars, int numpeople);</b>
 
-•	train is the array that represents the number of passengers in the train
-•	capacity is the maximum number of people per car.
-•	numcars is the number of cars
-•	numpeople is the number of people you wish to load onto the train
+* train is the array that represents the number of passengers in the train
+* capacity is the maximum number of people per car.
+* numcars is the number of cars
+* numpeople is the number of people you wish to load onto the train
 
 Attempt to load the people into the train starting at the front of the train.  Each car can have no more than capacity people in it.  Return the number of people that could not be loaded (not enough room in the train).
 
