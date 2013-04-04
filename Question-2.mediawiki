@@ -31,7 +31,7 @@ Example (remember, this is just an example to help you understand the problem, d
 car # 1 (data stored in array[0]) has 2 people in it.
 
 Car number #3 (array at index 2) has the most people at 6.  Car number 5 (array at index 4) has the least people in it at 1. Thus, function will pass back 3 for through the pointer most and 5 through the pointer least.  
- 
+
 ===Part B(10 marks):===
 
 <b>int load(int train[], int capacity, int numcars, int numpeople);</b>
@@ -82,5 +82,3 @@ When the function is done, the train array would be as follows:
 |}
 
 The function would return 0 because 15 passengers could be fully loaded onto the train
-
- 
