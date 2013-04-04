@@ -47,15 +47,42 @@ Attempt to load the people into the train starting at the front of the train.  E
 
 Example (remember, this is just an example to help you understand the problem, do not use the specific values in your solution)  Suppose the train has 5 cars and each car can hold 10 people and you wanted to add 15 people.  (numcars = 5 and capacity = 10, numpeople=15)  Suppose that initially the train array had the following:
 
-2	5	6	4	1
-0	1	2	3	4
+{|class="wikitable"
+   style="text-align: center;"
+|-
+|2
+|5
+|6
+|4
+|1
+|-
+|0
+|1
+|2
+|3
+|4
+|}
 
 The number of people you want to add is 15.
 
 When the function is done, the train array would be as follows:
 
-10	10	8	4	1
-0	1	2	3	4
+{|class="wikitable"
+   style="text-align: center;"
+|-
+|10
+|10
+|8
+|4
+|1
+|-
+|0
+|1
+|2
+|3
+|4
+|}
+
 The function would return 0 because 15 passengers could be fully loaded onto the train
 
  
