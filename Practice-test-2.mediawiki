@@ -1,0 +1,138 @@
+==Question 1 (8 marks):  What is the EXACT output of the following program?==
+
+#include <stdio.h>
+#define SIZE 4
+
+void f1(int arr1[],int arr2[],int size);
+void print_it_out(int arr[],int size);
+
+int main(void){
+  int A[SIZE]={4,6,2,8};
+  int B[SIZE]={5,3,6,7};
+
+  print_it_out(A,SIZE);
+  print_it_out(B,SIZE);
+
+  f1(A,B,SIZE);
+  print_it_out(A,SIZE);
+  print_it_out(B,SIZE);
+}
+void f1(int arr1[],int arr2[],int size){
+  int i;
+  for (i=0;i<size;i++){
+    if (arr1[i] > arr2[i])
+      arr1[i]=arr1[i]-arr2[i];
+    else
+      arr2[i]=arr2[i]+arr1[i];
+  }
+}
+
+void print_it_out(int arr[],int size){
+  int i;
+  for (i=0;i<size;i++){
+    printf("%d ",arr[i]);
+  }
+  printf("\n");
+}
+
+
+ 
+Question 2 (20 marks): Programming
+
+This question is in two parts read each part carefully.  Even if you do not know how to do one part properly you could still get full marks on the other parts.
+
+All question relates to the problem of storing passenger information of trains.  Each train is represented by an integer array.  Each element of the array represents the number of passengers in a car of the train.  You will write the following functions:
+
+Part A(10 marks):
+
+void GetStats(int train[],int numcars ,int* most,int* least);
+
+Each car of the train is numbered starting with the first car as 1.  numcars represent the number of cars in the train.  Find the cars with the most people and least people in them and pass their car number back through the pointers most and least.
+
+Example (remember, this is just an example to help you understand the problem, do not use the specific values in your solution):  Suppose numcars was 5 and the train array looked like the following:
+
+2
+5	6	4	1
+0	1	2	3	4
+
+		car # 1 has 2 people in it.
+
+Car number #3 (array at index 2) has the most people at 6.  Car number 5 (array at index 4) has the least people in  it at 1. Thus, function will pass back 3 for through the pointer most and 5 through the pointer least.  
+ 
+Part B(10 marks):
+
+int Load(int train[], int capacity, int numcars, int numpeople);
+
+•	train is the array that represents the number of passengers in the train
+•	capacity is the maximum number of people per car.
+•	numcars is the number of cars
+•	numpeople is the number of people you wish to load onto the train
+
+Attempt to load the people into the train starting at the front of the train.  Each car can have no more than capacity people in it.  Return the number of people that could not be loaded (not enough room in the train).
+
+Example (remember, this is just an example to help you understand the problem, do not use the specific values in your solution)  Suppose the train has 5 cars and each car can hold 10 people and you wanted to add 15 people.  (numcars = 5 and capacity = 10, numpeople=15)  Suppose that initially the train array had the following:
+
+2	5	6	4	1
+0	1	2	3	4
+
+The number of people you want to add is 15.
+
+When the function is done, the train array would be as follows:
+
+10	10	8	4	1
+0	1	2	3	4
+The function would return 0 because 15 passengers could be fully loaded onto the train
+
+ 
+Question 3 (12marks):  What is the EXACT output of this program?
+#include <stdio.h>
+void silly(int arr[], int sz, int* a, int* b, int* c, int* d);
+void go(int arr1[], int arr2[],int arr3[],int sz);
+void print(int arr[],int sz);
+
+int main(void){
+  int first[5]={3,-10,8,5,2};
+  int second[10]={-1,-2,-3,-4,-5,-6,-7,-8,-9,-10};
+  int third[4], fourth[4], fifth[8];
+
+  silly(first, 5, &third[0], &third[1], &third[2], &third[3]);
+  print(third,4);
+  silly(second, 10, &fourth[0],&fourth[1],&fourth[2],&fourth[3]);
+  print(fourth,4);
+  go(fifth, third, fourth, 8);
+  print(third,4);
+  print(fourth,4);
+  print(fifth,8);
+}
+void silly(int arr[], int sz, int* a, int* b, int* c, int* d){
+  int i;
+  *a=*b=*c=*d=0;
+  for(i=0;i<sz;i++){
+    if(arr[i]>=0)
+      *a=*a+1;
+    else
+      *b=*b+1;
+    if(arr[i]%2==0)
+      *c=*c+1;
+    else
+      *d=*d+1;
+  }
+}
+void go(int arr1[], int arr2[],int arr3[],int sz){
+  int i;
+  int j=0;
+  int k=0;
+  for(i=0;i<sz;i++){
+    if(i%2==0)
+      arr1[i]=arr2[j++];
+    else
+      arr1[i]=arr3[k++];
+  }
+}
+void print(int arr[],int sz){
+  int i;
+  for(i=0;i<sz;i++){
+    printf("%d ",arr[i]);
+  }
+  printf("\n");
+}
