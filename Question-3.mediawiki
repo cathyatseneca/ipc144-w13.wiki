@@ -1,0 +1,54 @@
+What is the EXACT output of this program? (12 marks)
+<pre>
+#include <stdio.h>
+void silly(int arr[], int sz, int* a, int* b, int* c, int* d);
+void go(int arr1[], int arr2[],int arr3[],int sz);
+void print(int arr[],int sz);
+
+int main(void){
+  int first[5]={3,-10,8,5,2};
+  int second[10]={-1,-2,-3,-4,-5,-6,-7,-8,-9,-10};
+  int third[4], fourth[4], fifth[8];
+
+  silly(first, 5, &third[0], &third[1], &third[2], &third[3]);
+  print(third,4);
+  silly(second, 10, &fourth[0],&fourth[1],&fourth[2],&fourth[3]);
+  print(fourth,4);
+  go(fifth, third, fourth, 8);
+  print(third,4);
+  print(fourth,4);
+  print(fifth,8);
+}
+void silly(int arr[], int sz, int* a, int* b, int* c, int* d){
+  int i;
+  *a=*b=*c=*d=0;
+  for(i=0;i<sz;i++){
+    if(arr[i]>=0)
+      *a=*a+1;
+    else
+      *b=*b+1;
+    if(arr[i]%2==0)
+      *c=*c+1;
+    else
+      *d=*d+1;
+  }
+}
+void go(int arr1[], int arr2[],int arr3[],int sz){
+  int i;
+  int j=0;
+  int k=0;
+  for(i=0;i<sz;i++){
+    if(i%2==0)
+      arr1[i]=arr2[j++];
+    else
+      arr1[i]=arr3[k++];
+  }
+}
+void print(int arr[],int sz){
+  int i;
+  for(i=0;i<sz;i++){
+    printf("%d ",arr[i]);
+  }
+  printf("\n");
+}
+</pre>
