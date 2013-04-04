@@ -1,4 +1,4 @@
-Question 1 (8 marks):  What is the EXACT output of the following program?
+What is the EXACT output of the following program? (8 marks)
 
     #include <stdio.h>
     #define SIZE 4
