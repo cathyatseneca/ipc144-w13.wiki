@@ -20,14 +20,13 @@ Example (remember, this is just an example to help you understand the problem, d
 |4
 |1
 |-
+| style="border-style: none; border-width: 0px"| 
 |0
 |1
 |2
 |3
 |4
 |-
-|Butter
-|Ice cream 
 |}
 
 
