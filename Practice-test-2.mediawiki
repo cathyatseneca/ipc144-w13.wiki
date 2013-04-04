@@ -1,5 +1,6 @@
-
 This is an old test I gave. I would rate this test to be on the normal side in terms of difficulty
+
+NOTE:  This old test does not have a file question in it but your test will have at least 1 file question. 
 
 Before you start do the following:
 
