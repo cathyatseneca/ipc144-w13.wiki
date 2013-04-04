@@ -1,12 +1,12 @@
-Programming
+<b>Programming</b>
 
 This question is in two parts read each part carefully.  Even if you do not know how to do one part properly you could still get full marks on the other parts.
 
 All question relates to the problem of storing passenger information of trains.  Each train is represented by an integer array.  Each element of the array represents the number of passengers in a car of the train.  You will write the following functions:
 
-Part A (10 marks):
+<b>Part A (10 marks):</b>
 
-void getStats(int train[],int numcars ,int* most,int* least);
+<b>void getStats(int train[],int numcars ,int* most,int* least);</b>
 
 Each car of the train is numbered starting with the first car as 1.  numcars represent the number of cars in the train.  Find the cars with the most people and least people in them and pass their car number back through the pointers most and least.
 
@@ -14,24 +14,25 @@ Example (remember, this is just an example to help you understand the problem, d
 
 {|class="wikitable"
    style="text-align: center;"
+|-
 |2
 |5
 |6
 |4
 |1
-|- style="border: none;"
+|-
 |0
 |1
 |2
 |3
 |4
-
 |}
 
 
-		car # 1 has 2 people in it.
 
-Car number #3 (array at index 2) has the most people at 6.  Car number 5 (array at index 4) has the least people in  it at 1. Thus, function will pass back 3 for through the pointer most and 5 through the pointer least.  
+		car # 1 (data stored in array[0]) has 2 people in it.
+
+Car number #3 (array at index 2) has the most people at 6.  Car number 5 (array at index 4) has the least people in it at 1. Thus, function will pass back 3 for through the pointer most and 5 through the pointer least.  
  
 Part B(10 marks):
 
