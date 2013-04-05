@@ -26,7 +26,7 @@ void getStats(int train[],int numcars ,int* most,int* least){
     if(train[i] > train[*most-1]){
       *most=i+1;     
    }
-    if(train[i] > train[*least-1]){
+    if(train[i] < train[*least-1]){
       *least=i+1;
    }
 }
