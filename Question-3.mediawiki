@@ -52,3 +52,6 @@ void print(int arr[],int sz){
   printf("\n");
 }
 </pre>
+
+* [[Question 1]]
+* [[Question 2]]
