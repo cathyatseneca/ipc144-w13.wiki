@@ -1,0 +1,30 @@
+Q1==Q2:==
+===Part A===
+<pre>
+/* the most important thing is to understand what the question is asking.  The question is not asking
+   for the highest number of passengers in a car or lowest.  It wants to know <i>which</i> car has the
+   highest or lowest*/
+void getStats(int train[],int numcars ,int* most,int* least){
+  int i;
+  *most = 1;    //assume first car has most
+  *least = 1;  //assume first car has least
+
+
+    //since *most/*least stores car number, the relationship between car number and array index is
+    //array index == carnumber -1.  So we use that to access our array.
+    //code is similar to the question we did in class
+
+  for(i =0;i<numcars;i++){
+    if(train[i] > train[*most-1]){
+      *most=i+1;     
+   }
+    if(train[i] > train[*least-1]){
+      *least=i+1;
+   }
+}
+</pre>
+
+===Part B===
+<pre>
+
+</pre>
