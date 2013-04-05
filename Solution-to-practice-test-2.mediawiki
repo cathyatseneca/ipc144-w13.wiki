@@ -50,7 +50,4 @@ int load(int train[], int capacity, int numcars, int numpeople){
     i++;      
   }
 }
-
-
-}
 </pre>
