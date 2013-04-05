@@ -36,3 +36,6 @@ What is the EXACT output of the following program? (8 marks)
     }
 
  
+* [[Question 1]]
+* [[Question 2]]
+* [[Question 3]]
