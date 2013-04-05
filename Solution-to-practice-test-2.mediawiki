@@ -1,4 +1,4 @@
-Q1==Q2:==
+==Q2:==
 ===Part A===
 <pre>
 /* the most important thing is to understand what the question is asking.  The question is not asking
@@ -26,5 +26,30 @@ void getStats(int train[],int numcars ,int* most,int* least){
 
 ===Part B===
 <pre>
+int load(int train[], int capacity, int numcars, int numpeople){
 
+  int i=0;
+  int room=0;   //amount of room available in each car
+  //go through each car of the train (ie go through each element starting
+  //with train[0]
+  while (i < numcars && numpeople !=0){
+    //capacity - train[i] == amount of room in current car
+    room= capacity-train[i];
+
+    //if there are more people than will fit in current 
+    //car, fill it up and reduce numpeople accordingly
+    if(numpeople > room){
+      numpeople=numpeople-room;
+      train[i]=capacity;
+    }
+    //if we can fit them all in, then fit them all in
+    else{
+      train[i]=train[i]+numpeople;
+      numpeople=0;
+    }      
+  }
+}
+
+
+}
 </pre>
