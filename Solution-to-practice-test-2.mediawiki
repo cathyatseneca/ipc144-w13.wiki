@@ -46,7 +46,8 @@ int load(int train[], int capacity, int numcars, int numpeople){
     else{
       train[i]=train[i]+numpeople;
       numpeople=0;
-    }      
+    }
+    i++;      
   }
 }
 
