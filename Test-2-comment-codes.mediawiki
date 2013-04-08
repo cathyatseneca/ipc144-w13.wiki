@@ -1,0 +1,12 @@
+Q1:
+
+* A - index error
+* B - the sum/total should be declared as floating point value or int/int division will cause decimals to be dropped.
+* C - counting not correctly done
+* D - if you want to increment a value pointed to by a pointer, you need to use brackets:  *numOver80++ will not work (it will actually increment the address then dereference).  It has to be (*numOver80)++
+
+Q2
+
+* A - Need a loop to go through all records in file 
+* B - Need separate variable to store year you read for one record vs. year you read from user
+* C - Missing year check
