@@ -6,6 +6,7 @@ This repository contains material for IPC144 (section E in particular) Winter 20
 * [[videos]]
 * [[Test 1 comment codes]]
 * [[Test 2 comment codes]]
+* [[Final comment codes]]
 
 ==Practice questions==
 * [[Practice Test 1]] - the [[solution to practice test1]]
